@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Total Elite Service - Commande</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f4f7f6; font-family: sans-serif; }
+        .header-section { background: white; border-bottom: 4px solid #0d6efd; }
+        .prix { font-weight: bold; color: #d63031; }
+        .category-head { background-color: #dfe6e9; font-weight: bold; text-align: center; color: #2d3436; }
+        .table-container { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .btn-whatsapp { background-color: #25D366; color: white; font-weight: bold; }
+        .btn-whatsapp:hover { background-color: #128C7E; color: white; }
+    </style>
+</head>
+<body>
+
+    <div class="header-section shadow-sm mb-4">
+        <div class="container text-center py-4">
+            <img src="photo.jpg" alt="Total Elite Service" class="img-fluid rounded mb-3" style="max-height: 200px;">
+            
+            <h1 class="fw-bold">TOTAL ELITE SERVICE</h1>
+            <p class="lead mb-1">📍 <strong>Adresse :</strong> Bohicon, Bénin</p>
+            <p>📞 <strong>Contact :</strong> 
+                <a href="tel:+22995327629" class="btn btn-primary shadow-sm">
+                    +229 95 32 76 29
+                </a>
+            </p>
+        </div>
+    </div>
+
+    <div class="container mb-5">
+        <div class="table-container">
+            <h4 class="text-center mb-4">📋 LISTE DES PRODUITS & COMMANDE</h4>
+            
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Désignation</th>
+                            <th>Prix (FCFA)</th>
+                            <th style="width: 100px;">Qté</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="category-head"><td colspan="3">🍻 BIÈRES & ALCOOLS</td></tr>
+                        <tr><td>Flag</td><td class="prix">6100</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>La Béninoise 0.66</td><td class="prix">6100</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>La Béninoise 0.33</td><td class="prix">6700</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Beaufort 0.50</td><td class="prix">6100</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Beaufort 0.33</td><td class="prix">8900</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Chill 0.50</td><td class="prix">5200</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Chill 0.33</td><td class="prix">6700</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Pils Togo 0.66</td><td class="prix">7800</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Pils Togo 0.33</td><td class="prix">9500</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>BB Lager 0.66</td><td class="prix">7800</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>BB Lager 0.33</td><td class="prix">9500</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Castel</td><td class="prix">5200</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Dopel Noir</td><td class="prix">6100</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Awoyo</td><td class="prix">9200</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Pils Bénin</td><td class="prix">6900</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Eku</td><td class="prix">11500</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+
+                        <tr class="category-head"><td colspan="3">🥤 SUCRERIES</td></tr>
+                        <tr><td>Sucrerie 0.50</td><td class="prix">4300</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Sucrerie 0.33</td><td class="prix">4700</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Malta Café</td><td class="prix">6700</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Sprite (Carnet)</td><td class="prix">5500</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Coca-Cola (Carnet)</td><td class="prix">5500</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Fanta</td><td class="prix">5500</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+
+                        <tr class="category-head"><td colspan="3">⚡ ÉNERGIE & LUXE</td></tr>
+                        <tr><td>Dopel Energy</td><td class="prix">9700</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>XXL Energy</td><td class="prix">9700</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Guinness</td><td class="prix">12600</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Vody</td><td class="prix">12600</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Racine</td><td class="prix">9000</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Desperado</td><td class="prix">9000</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Rox</td><td class="prix">12000</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Carnet Heineken</td><td class="prix">7700</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Heineken (Bouteille)</td><td class="prix">17500</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+
+                        <tr class="category-head"><td colspan="3">💧 EAUX & AUTRES</td></tr>
+                        <tr><td>Eau Fresh</td><td class="prix">1300</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Contesse 0.33</td><td class="prix">1400</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Contesse 1.5</td><td class="prix">2300</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>FIFA</td><td class="prix">2000</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Kuwab</td><td class="prix">2300</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Possotomè</td><td class="prix">2500</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                        <tr><td>Poso Citron</td><td class="prix">2400</td><td><input type="number" class="form-control" min="0" value="0"></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-4">
+                <label class="form-label fw-bold">📍 Précisez votre quartier à Bohicon :</label>
+                <textarea class="form-control" rows="2" placeholder="Ex: Près de l'agence... maison avec portail bleu..."></textarea>
+            </div>
+
+            <button class="btn btn-whatsapp w-100 mt-4 py-3 shadow">
+                ✅ Envoyer la commande via WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <footer class="text-center pb-4 text-muted">
+        <hr class="w-50 mx-auto">
+        <small>&copy; 2025 Total Elite Service - Bohicon, Bénin</small>
+    </footer>
+
+</body>
+</html>
